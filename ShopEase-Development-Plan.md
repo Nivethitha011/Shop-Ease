@@ -1,7 +1,5 @@
 # ShopEase Development Plan
 
-Prepared 24 December 2026, based on the six wireframes and current code in the Nivethitha011/Shop-Ease repository
-
 ## Scope and assumptions
 
 ShopEase is an online shopping web app. This plan covers a **frontend-only first version**: products come from local mock data, and sign-in and payment are simulated.
